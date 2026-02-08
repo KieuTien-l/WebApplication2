@@ -1,0 +1,27 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model ToDo
+
+<h2>SỬA CÔNG VIỆC</h2>
+
+<form asp-action="Edit" method="post">
+    <input asp-for="Id" type="hidden" />
+
+    <label>Tên công việc</label><br />
+    <input asp-for="TenCongViec" />
+    <br /><br />
+
+    <label>
+        <input asp-for="HoanThanh" />
+        Hoàn thành
+    </label>
+
+    <br /><br />
+    <button type="submit">Sửa</button>
+</form>
+
+<a asp-action="todo">Quay trở lại</a>

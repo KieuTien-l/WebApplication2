@@ -1,0 +1,22 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model ToDo
+
+<h2>XÓA CÔNG VIỆC</h2>
+
+<p>Bạn có chắc muốn xóa công việc này không?</p>
+
+<p>
+    <b>@Model.TenCongViec</b>
+</p>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit">Xóa</button>
+    <a asp-action="todo">Hủy</a>
+</form>
+
